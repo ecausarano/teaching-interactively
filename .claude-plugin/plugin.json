@@ -1,0 +1,8 @@
+{
+  "name": "teaching-interactively",
+  "description": "Socratic teaching workflow for deep concept mastery. Use after implementing a feature, reviewing a PR, or exploring a new concept.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Edoardo Causarano"
+  }
+}
